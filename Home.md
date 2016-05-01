@@ -12,6 +12,8 @@ Brief introduction of Rig Remote:
 * On-the-fly updates of scanning parameters during active scan operation.
 * Additional user input validation checks and validation of config and bookmark files.
 
+Rig Remote is released under MIT License and provided under a best effort approach.
+
 Other references:
 
 mailing list: https://groups.google.com/forum/#!forum/rig-remote
