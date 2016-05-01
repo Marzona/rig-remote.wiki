@@ -12,8 +12,9 @@ Rig Remote is launched from the console with :
     python ./rig-remote.py
 
 All the valid options are available requesting the help message :
-    ./python ./rig-remote.py --help
+
     python ./rig-remote.py --help
+
     usage: rig-remote.py [-h] [--file ALTERNATE_CONFIG_FILE] [--verbose]
 
     Remote application that interacts with the rig using rigctl protocol. Gqrx
