@@ -9,7 +9,7 @@ _As the time of writing the snippets of code are correct, but this may slightly 
 
 Rig Remote is launched from the console with :
 
-    ./python ./rig-remote.py
+    python ./rig-remote.py
 
 All the valid options are available requesting the help message :
     ./python ./rig-remote.py --help
