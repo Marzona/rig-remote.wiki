@@ -2,6 +2,18 @@
 
 ## The tool is misbehaving, what can I do ?
 
+1. Search on the mailing list archives if the same behavior is already reported. Ideally if it is a bug we have an issue on github for addressing it.
+2. Check on the issues pages, look for issues labeled as _bugs_: https://goo.gl/npHuH4 or the issues labeled as _feature request_ https://goo.gl/ZJS9f1
+
+At this point you need to inform us of a new unexpected behavior. Here is what we would like:
+
+1. if possible, try to reproduce the problem running Rig Remote from the console with the _-v_ flag
+2. capture the backtrace, if any, that Rig Remote is providing to you
+3. provide us the platform/OS you are using
+4. provide us the rig (software or hardware) you are using
+5. provide us the hardware (RaspberryPy, x86, ARM, other) you are using
+6. post a message in the mailing list.
+
 ## I want the feature X to be included in the tool, what can I do ?
 
 ## I want to get involved in the development of Rig Remote. How can I contribute ?
