@@ -1,3 +1,5 @@
+_this page is a draft_
+
 # Rig Remote User Manual
 
 ## Running Rig Remote
