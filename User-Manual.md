@@ -61,4 +61,8 @@ Bookmarks are saved as a csv file.
 * Frequency scanning starts a scan on the defined frequency range tuning one frequency every interval. Frequencies are in kilohertz, and may contain commas. If you select auto-bookmark, then one bookmark for each active frequency will be added once the scan has ended.
 * Bookmark scanning starts a scan with the frequencies listed in the bookmarks. A bookmark may be skipped by selecting it in the list and clicking the LOCK button. Bookmarks that are "locked out" will be highlighted in red. They may be unlocked by selecting and clicking LOCK again. 
 
-* options: Save-on-exit will save all the current parameters to the configuration file. Bookmarks are always saved, regardless of this setting. Always-on-top keeps the Rig Remote window above any others. 
+* 0ptions: 
+
+ Save-on-exit will save all the current parameters to the configuration file. Bookmarks are always saved, regardless of this setting. 
+ 
+ Always-on-top keeps the Rig Remote window above any others.  
