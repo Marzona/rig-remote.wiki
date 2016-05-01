@@ -13,4 +13,4 @@
 
 Yes, there is a mailing list, here is the link: https://groups.google.com/forum/#!forum/rig-remote.
 
-We use the list for getting in touch with the community of users. Feel free to subscribe and search on the mailing list for known issues and bugs.
+We use the list for getting in touch with the community of users. Feel free to subscribe and search on the mailing list for known issues, bugs and for reporting feedback and comments.
