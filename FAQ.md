@@ -1,6 +1,6 @@
 # Rig Remote F.A.Q. page
 
-## rig-remote is misbehaving, what can I do ?
+## Rig Remote is misbehaving, what can I do ?
 
 1. Search on the mailing list archives if the same behavior is already reported. Ideally if it is a bug we have an issue on github for addressing it.
 2. Check on the issues pages, look for issues labeled as _bugs_: https://goo.gl/npHuH4 or the issues labeled as _feature request_ https://goo.gl/ZJS9f1
@@ -14,7 +14,7 @@ At this point you need to inform us of a new unexpected behavior. Here is what w
 5. provide us the hardware (RaspberryPy, x86, ARM, other) you are using
 6. post a message in the mailing list with all the above details and other information you think would help us.
 
-## I want the feature X to be included in the tool, what can I do ?
+## I want the feature X to be included in Rig Remote, what can I do ?
 
 1. check in the mailing list archive if there is already a similar request.
 2. check on the issues labeled as _feature request_ if there is something similar: https://goo.gl/ZJS9f1
