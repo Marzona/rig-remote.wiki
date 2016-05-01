@@ -42,11 +42,23 @@ Bookmarks can be created, removed, recalled. The information that constitutes a 
 Bookmarks are saved as a csv file.
 
 ### Options panels on the right. There are different areas:
-* rig configuration: This defines the tcp/ip address of the rig to control. This may be in either dotted-decimal format or a fully qualified domain name. The port number default is what gqrx uses, but may be any port number greater than 1024.
-* rig control: The data entered here is used to create bookmarks, which in turn can be used to control the rig you are connecting to. Frequency is in hertz, and may contain commas to make things visually easier. Once a bookmark is added, the rig may be tuned to it by double-clicking on the bookmark in the list to the left. Data about the current frequency and mode the rig is tuned to can be retrieved by clicking the GET button. 
-* scanning options: general options that defined the behavior of the tool while doing a scan. This options are taken in consideration both while scanning bookmarks and frequency ranges. Delay is the amount of time the tool waits for a signal on a tuned frequency. Signal is the intensity of the signal to be considered enough for stopping here for Delay time. Passes represent the amount of loops over the bookmarks/defined frequency range. Record: request the rig to record the audio from the tuned frequency. Log logs the operations to a file 
-* Wait _to be updated_
-* frequency scanning: starts a scan on the defined frequency range tuning one frequency every interval. It is possible to add a bookmark entry for any activity found on the tuned signal during the configured tuning delay.
-* bookmark scanning: starts a scan with the frequencies listed in the bookmarks. The bookmarks that are selected are ignored. The scanning operations will take in consideration the scanning options configured.
-* lock button: _to be updated_
-* options: trivial...
+* Rig Configuration: This defines the tcp/ip address of the rig to control. This may be in either dotted-decimal format or a fully qualified domain name. The port number default is what gqrx uses, but may be any port number greater than 1024.
+* Rig Control: The data entered here is used to create bookmarks, which in turn can be used to control the rig you are connecting to. Frequency is in hertz, and may contain commas to make things visually easier. Once a bookmark is added, the rig may be tuned to it by double-clicking on the bookmark in the list to the left. Data about the current frequency and mode the rig is tuned to can be retrieved by clicking the GET button. 
+* Scanning Options: These are general options that define the behavior of Rig Remote while doing a scan. These options are used both while scanning bookmarks and frequency ranges.
+
+ Signal Level is the minimum strength of a signal needed in order for Rig Remote to detect it.
+
+ Delay is the amount of time Rig Remote stops once a signal has been detected, in seconds. Unless Wait has been checked, it will then resume scanning.
+
+ Passes specifies the number of loops over the bookmarks/defined frequency range. Entering 0 here will cause Rig Remote to continuously loop until you hit the STOP button.
+
+ Wait causes Rig Remote to wait indefinitely on an active signal until it is no longer detected. It then stays paused for the delay time specified above, and if no new signal is detected, it resumes scanning. This is available only in bookmark scanning. 
+
+ Record causes the rig to record the audio from an active signal, if the hardware supports it. 
+
+ Log causes all detected signals to be logged to a file, the name of which can be specified in the configuration file.
+
+* Frequency scanning starts a scan on the defined frequency range tuning one frequency every interval. Frequencies are in kilohertz, and may contain commas. If you select auto-bookmark, then one bookmark for each active frequency will be added once the scan has ended.
+* Bookmark scanning starts a scan with the frequencies listed in the bookmarks. A bookmark may be skipped by selecting it in the list and clicking the LOCK button. Bookmarks that are "locked out" will be highlighted in red. They may be unlocked by selecting and clicking LOCK again. 
+
+* options: Save-on-exit will save all the current parameters to the configuration file. Bookmarks are always saved, regardless of this setting. Always-on-top keeps the Rig Remote window above any others. 
