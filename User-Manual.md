@@ -67,4 +67,12 @@ Bookmarks are saved as a csv file.
 
  Save-on-exit will save all the current parameters to the configuration file. Bookmarks are always saved, regardless of this setting. 
  
- Always-on-top keeps the Rig Remote window above any others.  
+ Always-on-top keeps the Rig Remote window above any others. 
+
+####Notes on entering data and parameters:
+
+Rig Remote is fairly strict about what you can put in an entry field. If what you enter is something that Rig Remote can't work with, it will display a pop-up message and return you to the field to continue editing it. Sometimes you may be offered the option of using a default value instead.
+
+##Configuration file
+
+Rig Remote defaults to creating a configuration file in your home directory, as .rig-remote/rig-remote.conf (in Linux). That can be changed with the command line option shown above. In it you will find all the parameters listed above, plus the option to change the default log file name, in the form of parameter=value. If you delete a configuration option, Rig Remote will use the default value. 
