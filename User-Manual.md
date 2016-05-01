@@ -37,13 +37,13 @@ All the valid options are available requesting the help message :
 
 There are two main areas:
 ### Bookmarks on the left.
-A bookmark is a tuple of frequency, band, description. The band can be empty.
-Bookmarks can be created, removed, recalled. The information that constitute a bookmark can be entered manually or fetched from the rig (except for the description that is always to be manually entered).
+A bookmark is a tuple of frequency, mode, and description. The mode and description can be empty.
+Bookmarks can be created, removed, recalled. The information that constitutes a bookmark can be entered manually or fetched from the rig (except for the description; that must always be manually entered).
 Bookmarks are saved as a csv file.
 
 ### Options panels on the right. There are different areas:
-* rig configuration: this defines the tcp/ip coordinates of the rig to control
-* rig control: the data inserted here goes to the rig for tuning a signal. This can be called by double-clocking a bookmark entry or can be fetched from the rig itself. The data here can be added as a bookmark entry
+* rig configuration: This defines the tcp/ip address of the rig to control. This may be in either dotted-decimal format or a fully qualified domain name.
+* rig control: The data entered here is used to create bookmarks, which in turn can be used to control the rig you are connecting to. Frequency is in hertz, and may contain commas to make things visually easier. Once a bookmark is added, the rig may be tuned to it by double-clicking on the bookmark in the list to the left. Data about the current frequency and mode the rig is tuned to can be retrieved by clicking the GET button. 
 * scanning options: general options that defined the behavior of the tool while doing a scan. This options are taken in consideration both while scanning bookmarks and frequency ranges. Delay is the amount of time the tool waits for a signal on a tuned frequency. Signal is the intensity of the signal to be considered enough for stopping here for Delay time. Passes represent the amount of loops over the bookmarks/defined frequency range. Record: request the rig to record the audio from the tuned frequency. Log logs the operations to a file 
 * Wait _to be updated_
 * frequency scanning: starts a scan on the defined frequency range tuning one frequency every interval. It is possible to add a bookmark entry for any activity found on the tuned signal during the configured tuning delay.
