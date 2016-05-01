@@ -12,11 +12,19 @@ At this point you need to inform us of a new unexpected behavior. Here is what w
 3. provide us the platform/OS you are using
 4. provide us the rig (software or hardware) you are using
 5. provide us the hardware (RaspberryPy, x86, ARM, other) you are using
-6. post a message in the mailing list.
+6. post a message in the mailing list with all the above details and other information you think would help us.
 
 ## I want the feature X to be included in the tool, what can I do ?
 
+1. check in the mailing list archive if there is already a similar request.
+2. check on the issues labeled as _feature request_ if there is something similar: https://goo.gl/ZJS9f1
+3. post a message in the mailing list
+
 ## I want to get involved in the development of Rig Remote. How can I contribute ?
+First of all, thanks a lot.
+
+1. pickup an issue labeled as _help requested_ : https://goo.gl/p43XhM
+2. follow the hints described  [here](../wiki/Contribute) on how to contribute.
 
 ## What platforms/OS are supported ?
 [Take a look at this wiki page](../wiki/Supported-Platforms)
