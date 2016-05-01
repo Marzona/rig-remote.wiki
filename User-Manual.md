@@ -71,7 +71,7 @@ Bookmarks are saved as a csv file.
 
 ####Notes on entering data and parameters:
 
-Rig Remote is fairly strict about what you can put in an entry field. If what you enter is something that Rig Remote can't work with, it will display a pop-up message and return you to the field to continue editing it. Sometimes you may be offered the option of using a default value instead.
+Rig Remote is fairly strict about what you can put in an entry field. If you enter something that Rig Remote can't work with, it will display a pop-up message and return you to the field to continue editing it. Sometimes you may be offered the option of using a default value instead.
 
 ##Configuration file
 
