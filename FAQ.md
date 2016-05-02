@@ -29,6 +29,10 @@ First of all, thanks a lot.
 ## What platforms/OS are supported ?
 [Take a look at this wiki page](../wiki/Supported-Platforms)
 
+## I'm contributing, how can I run the unit tests?
+
+    python setup.py test
+
 ## I want to stay tuned with Rig Remote, is there a mailing list/forum/other?
 
 Yes, there is a mailing list, here is the link: https://groups.google.com/forum/#!forum/rig-remote.
