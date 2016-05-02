@@ -33,6 +33,9 @@ First of all, thanks a lot.
 
     python setup.py test
 
+or
+    python -m pytest -s --cov-report term-missing --cov-config ~/.coveragerc --cov modules ./test
+
 ## I want to stay tuned with Rig Remote, is there a mailing list/forum/other?
 
 Yes, there is a mailing list, here is the link: https://groups.google.com/forum/#!forum/rig-remote.
