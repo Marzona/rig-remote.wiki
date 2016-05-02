@@ -1,5 +1,3 @@
-_this page is a draft_
-
 # Rig Remote User Manual
 
 This wiki page is what we have so far as a user manual for Rig Remote. The UI is pretty intuitive and the tool in general is simple.
@@ -7,9 +5,17 @@ _As the time of writing the snippets of code are correct, but this may slightly 
 
 ## Running Rig Remote
 
-Rig Remote is launched from the console with :
+If you are using Rig Remote from the git repository, Rig Remote is launched from the console with :
 
     python ./rig-remote.py
+
+If you installed the EGG with:
+
+    easy_install rig_remote-2.0-py2.7.egg
+
+Then Rig Remote is launched from the console with :
+
+    python /usr/local/bin/rig-remote.py
 
 All the valid options are available requesting the help message :
 
@@ -32,6 +38,8 @@ All the valid options are available requesting the help message :
     features: Tim Sweeney <mainetim@gail.com> License: MIT License Copyright (c)
     2014 Rafael Marmelo Copyright (c) 2015 Simone Marzona Copyright (c) 2016 Tim
     Sweeney
+
+
 
 ## A Brief Tour of Rig Remote's Display
 
