@@ -41,3 +41,10 @@ or
 Yes, there is a mailing list, here is the link: https://groups.google.com/forum/#!forum/rig-remote.
 
 We use the list for getting in touch with the community of users. Feel free to subscribe and search on the mailing list for known issues, bugs and for reporting feedback and comments.
+
+## How can I get the code?
+
+There are various options: 
+1. you can git clone this repository
+2. you can get the tarball of one release from github https://github.com/Marzona/rig-remote/releases
+3. you can install through easy_install from https://pypi.python.org/pypi/rig-remote/$(release_number)
