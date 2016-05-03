@@ -51,3 +51,9 @@ There are various options:
 2. you can get the tarball of one release from github https://github.com/Marzona/rig-remote/releases
 
 3. you can install through easy_install from https://pypi.python.org/pypi/rig-remote/$(release_number)
+
+## Where can I find some info regarding RigCTL?
+
+Here you are:
+
+https://manned.org/rigctl/e8026f22
