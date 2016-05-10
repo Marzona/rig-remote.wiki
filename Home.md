@@ -21,3 +21,5 @@ mailing list: https://groups.google.com/forum/#!forum/rig-remote
 Rig Remote releases: https://github.com/Marzona/rig-remote/releases
 
 Our defined Milestones: https://github.com/Marzona/rig-remote/milestones
+
+Pypi package page: https://pypi.python.org/pypi/rig-remote
