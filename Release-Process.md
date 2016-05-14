@@ -8,6 +8,7 @@ The release process is outlined as follows:
 ## What happens at release time
 
 * review the test coverage, double check that all the unit tests are passing
+* review if there are new requirements for using the software (regarding the python version, as an example)
 * sync with all the collaborators
 * merge devel branch into master branch
 * tag the master branch with the next release
