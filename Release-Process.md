@@ -11,8 +11,8 @@ The release process is outlined as follows:
 * review if there are new requirements for using the software (regarding the python version, as an example)
 * sync with all the collaborators
 * merge devel branch into master branch
-* tag the master branch with the next release
-* update the main wiki page
-* create and upload the egg package (release.sh)
+* tag the master branch with the next release (release.sh or setup.py)
+* update the main wiki page and readme.md
+* create and upload the egg package (release.sh or setup.py)
 * send out the news on the ML
 
