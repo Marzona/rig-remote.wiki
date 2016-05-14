@@ -43,7 +43,3 @@ We want to track the work done through github as much as possible. All the previ
 2. new feature or improvement.
    - all the _relevant_ development of Rig Remote is tracked in issues. All the _relevant_ issues are grouped in milestones that define the bigger picture of a set of issues.
    - at this point everything starts with an issue and a branch from devel (we try to avoid to progress the tool from master branch). The branch name should reference at least the issue number. Provide the code and the related unit tests, merge the code mentioning the issue link in the commit message and resolve the issue.
-
-# Release process
-_this is a draft_
-_we do not have a formalized release process_
