@@ -1,5 +1,3 @@
-_this is a draft_
-
 The release process is outlined as follows:
 
 ## Requirements
