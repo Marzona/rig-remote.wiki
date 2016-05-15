@@ -57,3 +57,5 @@ There are various options:
 Here you are:
 
 https://manned.org/rigctl/e8026f22
+
+https://manned.org/rigctl.1
