@@ -3,7 +3,7 @@ The release process is outlined as follows:
 ## Requirements
 * release happens when a milestone is reached, when all issues of a release are closed
 * the devel branch enters code freeze and all the efforts are focused on using the tool and fixing bugs
-* no open issues labeled as bugs should be present in devel branch for a _reasonable_ amount of time (2 weeks?)
+* no open issues labeled as bugs should be present in devel branch for a _reasonable_ amount of time (2 weeks?) during code freeze
 
 ## What happens at release time
 
