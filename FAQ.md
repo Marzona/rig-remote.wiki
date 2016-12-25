@@ -34,7 +34,7 @@ First of all, thanks a lot.
     python setup.py test
 
 or
-     python -m pytest  --cov-report term-missing --cov-config ~/.coveragerc --cov ./rig_remot
+     python -m pytest  --cov-report term-missing --cov-config ~/.coveragerc --cov ./rig_remote
 
 ## I want to stay tuned with Rig Remote, is there a mailing list/forum/other?
 
