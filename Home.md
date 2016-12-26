@@ -1,6 +1,6 @@
 # Welcome to the Rig Remote wiki!
 
-[[https://github.com/marzona/rig-remote/blob/master/screenshots/rig-remote-fork.png|alt=rig-remote ui]]
+[[https://github.com/marzona/rig-remote/blob/master/screenshots/rig-remote.png|alt=rig-remote ui]]
 
 Brief introduction of Rig Remote:
 
