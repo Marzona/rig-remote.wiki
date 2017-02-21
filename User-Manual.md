@@ -71,7 +71,7 @@ This set of options are located in the top right part of the UI, they are presen
 
 * Rig Configuration: This defines the tcp/ip address and port of the rig to control. This may be in either dotted-decimal format or a fully qualified domain name. The port number default is what gqrx uses, but may be any port number greater than 1024.
 
-* Rig Control: The data entered here is used to create bookmarks, which in turn can be used to control the rig you are connecting to. The frequency is expressed in hertz, and it may contain commas to make things visually easier. Once a bookmark is added, the rig may be tuned to it by using the RECALL and the SET button.
+* Rig Control (there may be more than one): The data entered here is used to create and delete bookmarks, which in turn can be used to control the rig you are connecting to. The frequency is expressed in Hertz, and it may contain commas to make things visually easier. Once a bookmark is added, the rig may be tuned to it by using the RECALL and the SET button. The removal of a bookmark is done selecting the bookmark and using the delete button on one of the rig-control areas.
 The current frequency and mode the rig is tuned to can be retrieved by clicking the GET button.
 
 ### Scanning controls.<a name="scanning_controls"></a>
