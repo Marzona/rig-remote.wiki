@@ -1,5 +1,5 @@
 # Rig Remote User Manual
-# Table of contents
+## Table of contents
 1. [Running Rig Remote](#running_rig_remote)
 2. [A Brief Tour of Rig Remote's Display](#rig_remote_display)
     1. [Rig Control options](#rig_control_options)
