@@ -1,9 +1,17 @@
 # Rig Remote User Manual
+# Table of contents
+1. [Running Rig Remote](#running_rig_remote)
+2. [A Brief Tour of Rig Remote's Display](#rig_remote_display)
+    1. [Rig Control options](#rig_control_options)
+    2. [Bookmarks Panel](#bookmarks_panel)
+    3. [Scanning Control](#scanning_controls)
+    4. [Bookmarks import and export](#bookmarks_import_and_export)
+3. [Configuration file](#configuration_file)
 
 This wiki page is what we have so far as a user manual for Rig Remote. The UI is pretty intuitive and the tool in general is simple.
 _As the time of writing the snippets of code are correct, but this may slightly differ in the future._
 
-## Running Rig Remote
+## Running Rig Remote <a name="running_rig_remote"></a>
 
 If you are using Rig Remote from the git repository, Rig Remote is launched from the console with :
 
@@ -41,7 +49,7 @@ All the valid options are available requesting the help message :
     Sweeney
 
 
-## A Brief Tour of Rig Remote's Display
+## A Brief Tour of Rig Remote's Display<a name="rig_remote_display"></a>
 
 Since release 3 rig-remote is able to connect two rigs. The UI has changed to accomodate this new feature. Some controls have been added and some of the previous controls has been moved to the menú bar.
 The rationale behind being able to control more than one rig from a single tool may seem not obvious/useful. The careful reader will see that this feature enables the user :
@@ -53,12 +61,12 @@ There are three main areas: Bookmarks panel (left), rig controls (top right) and
 
 While all the basic buttons that allows for the interaction with the rigs are duplicated, one set for each rig, all the scanning features apply to the first rig only.
 
-### Bookmarks panel.
+### Bookmarks panel.<a name="bookmarks_panel"></a>
 A bookmark is a tuple of frequency, mode, and description. The mode and description can be empty.
 Bookmarks can be created, removed, recalled. The information that constitutes a bookmark can be entered manually or fetched from the rig (except for the description; that must always be manually entered).
 Bookmarks are saved as a csv file.
 
-### Rig Control options.
+### Rig Control options.<a name="rig_control_options"></a>
 This set of options are located in the top right part of the UI, they are present in two sets reporting the same options.
 
 * Rig Configuration: This defines the tcp/ip address and port of the rig to control. This may be in either dotted-decimal format or a fully qualified domain name. The port number default is what gqrx uses, but may be any port number greater than 1024.
@@ -66,7 +74,7 @@ This set of options are located in the top right part of the UI, they are presen
 * Rig Control: The data entered here is used to create bookmarks, which in turn can be used to control the rig you are connecting to. The frequency is expressed in hertz, and it may contain commas to make things visually easier. Once a bookmark is added, the rig may be tuned to it by using the RECALL and the SET button.
 The current frequency and mode the rig is tuned to can be retrieved by clicking the GET button.
 
-### Scanning controls.
+### Scanning controls.<a name="scanning_controls"></a>
 Remember that the scanning features apply only to the first rig.
 
 * Scanning Options: These are general options that define the behavior of Rig Remote while doing a scan. These options are used both while scanning bookmarks and frequency ranges.
@@ -87,21 +95,21 @@ Remember that the scanning features apply only to the first rig.
 
 * Bookmark scanning starts a scan with the frequencies listed in the bookmarks. A bookmark may be skipped by selecting it in the list and clicking the LOCK button. Bookmarks that are "locked out" will be highlighted in red. They may be unlocked by selecting and clicking LOCK again.
 
-* 0ptions:
+* Options:
 
  Save-on-exit will save all the current parameters to the configuration file. Bookmarks are always saved, regardless of this setting.
 
  Always-on-top keeps the Rig Remote window above any others.
 
-### Bookmarks import and export
+### Bookmarks import and export..<a name="bookmarks_import_and_export"></a>
 
 Import and export functions are accessible through the bookmarks menú. Rig-remote supports only rig-remote and gqrx as file formats.
 While importing, Rig-remote will detect the format of the imported bookmark file. When exporting the bookmarks the user is asked to choose the output format.
 
-####Notes on entering data and parameters:
+**Notes on entering data and parameter field.**
 
 Rig Remote is fairly strict about what you can put in an entry field. If you enter something that Rig Remote can't work with, it will display a pop-up message and return you to the field to continue editing it. Sometimes you may be offered the option of using a default value instead.
 
-##Configuration file
+##Configuration file.<a name="configuration_file"></a>
 
 Rig Remote defaults to creating a configuration file in your home directory, as .rig-remote/rig-remote.conf (in Linux). That can be changed with the command line option shown above. In it you will find all the parameters listed above, plus the option to change the default log file name, in the form of parameter=value. If you delete a configuration option, Rig Remote will use the default value.
