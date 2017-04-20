@@ -7,6 +7,7 @@
     3. [Scanning Control](#scanning_controls)
     4. [Bookmarks import and export](#bookmarks_import_and_export)
 3. [Configuration file](#configuration_file)
+4. [Config_checker.py](#config_checker)
 
 This wiki page is what we have so far as a user manual for Rig Remote. The UI is pretty intuitive and the tool in general is simple.
 _As the time of writing the snippets of code are correct, but this may slightly differ in the future._
@@ -113,3 +114,32 @@ Rig Remote is fairly strict about what you can put in an entry field. If you ent
 ##Configuration file.<a name="configuration_file"></a>
 
 Rig Remote defaults to creating a configuration file in your home directory, as .rig-remote/rig-remote.conf (in Linux). That can be changed with the command line option shown above. In it you will find all the parameters listed above, plus the option to change the default log file name, in the form of parameter=value. If you delete a configuration option, Rig Remote will use the default value.
+The configuration file has been updated and now it has all the options grouped in sections identified by "[section_name]" for an easy reading. Lines starting with '#' or ';' are parsed as comments.
+
+### Config_checker.<a name="config_checker"></a>
+
+Config_checker has been added when I moved the configuration file syntax including sections. 
+
+    python ./config_checker.py --help
+    usage: config_checker.py [-h] [--check_config CHECK_CONFIG] [--dump]
+                             [--update_config UPDATE_CONFIG]
+
+    Utility to check the configuration files and to update them to the last
+    version.
+
+    optional arguments:
+      -h, --help            show this help message and exit
+      --check_config CHECK_CONFIG, -cc CHECK_CONFIG
+                            Path of the config folder we want to check.
+      --dump, -d            Dump some useful info for debugging.
+      --update_config UPDATE_CONFIG, -uc UPDATE_CONFIG
+                            Path of the folder we want to update.The config file
+                            will be overwritten and a .back file will be created
+                            too.
+
+
+Config Checker is providing three main features:
+
+* update_config: this option updates the configuration file of rig-remote to the version supported. I decided not to provide any backwards compatibility while going to configuration changes into Rig-remote. This small utility will cover this use case both for the configuration file and the bookmark file. The updated configuration file will have the same filename and a .back file will be saved with the previous config file.
+* dump: this option will dump several informations related to the Python versions and OS/platform versions. The main use case for this is while filing bugs or issues that may be related to or impacted by the environment or the Operating System.
+* check_config: this option will do a set of very simple (so far) checks on the configuration file and on the bookmarks file.
