@@ -9,10 +9,8 @@ At this point you need to inform us of a new unexpected behavior. Here is what w
 
 1. if possible, try to reproduce the problem running Rig Remote from the console with the _-v_ flag
 2. capture the backtrace, if any, that Rig Remote is providing to you
-3. provide us the platform/OS you are using
-4. provide us the rig (software or hardware) you are using
-5. provide us the hardware (RaspberryPy, x86, ARM, other) you are using
-6. post a message in the mailing list with all the above details and other information you think would help us.
+3. Create an issue on GitHub at https://tinyurl.com/lnzdyc7 and provide us the platform/OS you are using, rig (software or hardware) you are using, the hardware (RaspberryPy, x86, ARM, other) you are using.
+4. Moreover, if your rig-remote release provides config_checker.py, please execute python ./config_checker.py -d and paste the output in the issue.
 
 ## I want the feature X to be included in Rig Remote, what can I do ?
 
