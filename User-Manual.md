@@ -111,14 +111,15 @@ While importing, Rig-remote will detect the format of the imported bookmark file
 
 Rig Remote is fairly strict about what you can put in an entry field. If you enter something that Rig Remote can't work with, it will display a pop-up message and return you to the field to continue editing it. Sometimes you may be offered the option of using a default value instead.
 
-##Configuration file.<a name="configuration_file"></a>
+## Configuration file.<a name="configuration_file"></a>
 
 Rig Remote defaults to creating a configuration file in your home directory, as .rig-remote/rig-remote.conf (in Linux). That can be changed with the command line option shown above. In it you will find all the parameters listed above, plus the option to change the default log file name, in the form of parameter=value. If you delete a configuration option, Rig Remote will use the default value.
 The configuration file has been updated and now it has all the options grouped in sections identified by "[section_name]" for an easy reading. Lines starting with '#' or ';' are parsed as comments.
 
 ### Config_checker.<a name="config_checker"></a>
 
-Config_checker has been added when I moved the configuration file syntax including sections. 
+Config_checker has been added when I changed the configuration file syntax adding sections.
+I wrote this simple script for updating the configuration file and I added some other features that will become useful when submitting bug reports. The idea is that this tool will be used for managing all sort of upgrades that may happen in the future, and for directly submitting bug reports.
 
     python ./config_checker.py --help
     usage: config_checker.py [-h] [--check_config CHECK_CONFIG] [--dump]
