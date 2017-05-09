@@ -144,3 +144,5 @@ Config Checker is providing three main features:
 * update_config: this option updates the configuration file of rig-remote to the version supported. I decided not to provide any backwards compatibility while going to configuration changes into Rig-remote. This small utility will cover this use case both for the configuration file and the bookmark file. The updated configuration file will have the same filename and a .back file will be saved with the previous config file.
 * dump: this option will dump several informations related to the Python versions and OS/platform versions. The main use case for this is while filing bugs or issues that may be related to or impacted by the environment or the Operating System.
 * check_config: this option will do a set of very simple (so far) checks on the configuration file and on the bookmarks file.
+
+This tool is going to be expanded a bit in the future, but so far this is it.
