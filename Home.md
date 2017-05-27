@@ -15,7 +15,8 @@ Brief introduction of Rig Remote:
 * Control 2 rigs : tune/bookmark and scan on 2 rigs. The main use case is: tune a full duplex communication, scan/monitor a frequency range in "background" while tuning the interesting frequencies on the other one.
 * Keep in sync 2 rigs: use one as a panadapter (like Gqrx) and another one for reading the tuned frequency from.
 
-## **Note**: The bookmarking format has changed, if you used rig-remote before, you need to go through config-checker.py to update your config file.
+## **Important note**
+The bookmarking format has changed, if you used rig-remote before, you need to go through config-checker.py to update your config file.
 
 Rig Remote is released under MIT License and provided under a best effort approach.
 
