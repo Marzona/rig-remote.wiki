@@ -16,7 +16,9 @@ Brief introduction of Rig Remote:
 * Keep in sync 2 rigs: use one as a panadapter (like Gqrx) and another one for reading the tuned frequency from.
 
 ## **Important note**
-The bookmarking format has changed, if you used rig-remote before, you need to go through config-checker.py to update your config file.
+The bookmarking format has changed, if you used rig-remote before May 2016, you need to go through [config_checker](https://github.com/Marzona/rig-remote/wiki/User-Manual#config_checker) to update your config file, it's jsut a single automatic command, not so bad.
+
+## Licensing ##
 
 Rig Remote is released under MIT License and provided under a best effort approach.
 
